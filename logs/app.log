@@ -1,0 +1,4 @@
+2025-10-29T04:37:29.952Z info: Server running on port 4000
+2025-10-29T04:37:59.646Z info: Server running on port 4000
+2025-10-29T04:38:26.106Z info: Server running on port 4000
+2025-10-29T04:38:56.105Z error: MongoDB connection error connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
